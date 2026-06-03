@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Tab</title>
+    <!-- <link rel="icon" type="image/svg" href="favicon.svg" /> -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="clock-card">
+        <div id="clock">00:00</div>
+        <div id="date">Loading date...</div>
+      </div>
+
+      <form action="https://duckduckgo.com/" method="get" class="search-form" id="search-form">
+        <div class="search-input-wrapper">
+        <input
+          id="search-input"
+          type="text"
+          name="q"
+          placeholder="Search on web..."
+          autofocus
+          autocomplete="off"
+        />
+        <div class="search-buttons">
+            <button type="submit" id="btn-ddg" title="Search with DuckDuckGo">DDG</button>
+            <button type="submit" id="btn-google" title="Search with Google">Google</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="shortcuts-grid">
+
+        <!-- Shortcut 2: YouTube -->
+        <a href="https://youtube.com" class="shortcut-item">
+          <div class="icon-wrapper">
+            <img
+              class="favicon"
+              src="https://icons.duckduckgo.com/ip3/youtube.com.ico"
+              alt="YouTube"
+            />
+          </div>
+          <span>YouTube</span>
+        </a>
+
+        <!-- Shortcut 1: GitHub -->
+        <a href="https://github.com" class="shortcut-item">
+          <div class="icon-wrapper">
+            <!-- Dynamic DDG favicon API. Grabs high-quality favicons automatically -->
+            <img
+              class="favicon"
+              src="https://icons.duckduckgo.com/ip3/github.com.ico"
+              alt="GitHub"
+            />
+          </div>
+          <span>GitHub</span>
+        </a>
+
+        <!-- Shortcut 3: Reddit -->
+        <a href="https://reddit.com" class="shortcut-item">
+          <div class="icon-wrapper">
+            <img
+              class="favicon"
+              src="https://icons.duckduckgo.com/ip3/reddit.com.ico"
+              alt="Reddit"
+            />
+          </div>
+          <span>Reddit</span>
+        </a>
+
+        <!-- Shortcut 4: DuckDuckGo -->
+        <a href="https://web.whatsapp.com/" class="shortcut-item">
+          <div class="icon-wrapper">
+            <img
+              class="favicon"
+              src="https://web.whatsapp.com/favicon.ico"
+              alt="WhatsApp"
+            />
+          </div>
+          <span>WhatsApp</span>
+        </a>
+
+      </div>
+    </div>
+
+    <script src="clock.js"></script>
+  </body>
+</html>
